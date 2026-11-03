@@ -6,7 +6,53 @@
     <description>Recent content in Home on </description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 17 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 19 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Poster Presentation at the MIP Europe Workshop 2026 in Rome</title>
+      <link>http://localhost:1313/news/poster_rome/</link>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/news/poster_rome/</guid>
+      <description>&lt;p&gt;I had the pleasure of participating in the poster session at the &lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe
+Workshop 2026&lt;/a&gt; in Rome and presenting
+our recent work on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt;
+(jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A. Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;). You
+can already find all our numerical results
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;.
+Stay tuned for the paper!&lt;/p&gt;</description>
+      <content>&lt;p&gt;I had the pleasure of participating in the poster session at the &lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe
+Workshop 2026&lt;/a&gt; in Rome and presenting
+our recent work on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt;
+(jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A. Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;). You
+can already find all our numerical results
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;.
+Stay tuned for the paper!&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.pdf&#34;&gt;&lt;img src=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.png&#34; alt=&#34;Poster presented at the MIP Europe Workshop 2026&#34;&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    </item>
+    
+    <item>
+      <title>Talk at the EUROYoung Workshop 2026 in Lugano</title>
+      <link>http://localhost:1313/news/talk_lugano/</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/news/talk_lugano/</guid>
+      <description>&lt;p&gt;Today, I presented our new work (jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A.
+Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;) on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a
+Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt; for the first time at the &lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung Workshop
+2026&lt;/a&gt; in Lugano. You can already check out all
+the numerical results contained in our computational study
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;. The
+preprint will follow shortly. Stay tuned!&lt;/p&gt;</description>
+      <content>&lt;p&gt;Today, I presented our new work (jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A.
+Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;) on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a
+Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt; for the first time at the &lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung Workshop
+2026&lt;/a&gt; in Lugano. You can already check out all
+the numerical results contained in our computational study
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;. The
+preprint will follow shortly. Stay tuned!&lt;/p&gt;
+</content>
+    </item>
+    
     <item>
       <title>Talk at IFORS 2026 in Vienna</title>
       <link>http://localhost:1313/news/talk_wien/</link>
@@ -236,54 +282,232 @@ The accompanying open-source implementations are available
 Department of Mathematics&lt;br&gt;
 Universitätsring 15&lt;br&gt;
 54296 Trier&lt;br&gt;
-0651 / 201 - 3452&lt;br&gt;
 &lt;a href=&#34;mailto:stevens@uni-trier.de&#34;&gt;stevens@uni-trier.de&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Master of Science in Mathematics (2024)&lt;/strong&gt;&lt;br&gt;
+&lt;li&gt;&lt;strong&gt;Master of Science in Mathematics&lt;/strong&gt;&lt;br&gt;
+2024&lt;br&gt;
 Trier University, Germany&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Bachelor of Science in Business Mathematics (2022)&lt;/strong&gt;&lt;br&gt;
+&lt;li&gt;&lt;strong&gt;Bachelor of Science in Business Mathematics&lt;/strong&gt;&lt;br&gt;
+2022&lt;br&gt;
 Trier University, Germany&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;short-cv&#34;&gt;Short CV&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Since 07/2025:&lt;/strong&gt; Vice president of the &lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Since 10/2024:&lt;/strong&gt; PhD Student Mathematical Optimization at Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Since 10/2024:&lt;/strong&gt; Research and Teaching Assistant at Trier University, Department of Mathematics, working group &lt;a href=&#34;https://martinschmidt.squarespace.com/team&#34;&gt;&amp;ldquo;Nonlinear Optimization&amp;rdquo; (Prof. Dr. Martin Schmidt)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025:&lt;/strong&gt; Member of the Steering Committee within the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025:&lt;/strong&gt; Associate Member of the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;09/2024:&lt;/strong&gt; Master of Science in Mathematics, Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;09/2022:&lt;/strong&gt; Bachelor of Science in Business Mathematics, Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;08/2015 - 09/2018:&lt;/strong&gt; Banker at Kreissparkasse Rhein-Hunsrück&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;07/2025 - 07/2026&lt;/strong&gt; Vice president of the &lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Since 10/2024&lt;/strong&gt; PhD Student Mathematical Optimization at Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Since 10/2024&lt;/strong&gt; Research and Teaching Assistant at Trier University, Department of Mathematics, working group &lt;a href=&#34;https://martinschmidt.squarespace.com/team&#34;&gt;&amp;ldquo;Nonlinear Optimization&amp;rdquo; (Prof. Dr. Martin Schmidt)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025&lt;/strong&gt; Member of the Steering Committee within the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025&lt;/strong&gt; Associate Member of the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;09/2024&lt;/strong&gt; Master of Science in Mathematics, Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;09/2022&lt;/strong&gt; Bachelor of Science in Business Mathematics, Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;08/2015 - 09/2018&lt;/strong&gt; Banker at Kreissparkasse Rhein-Hunsrück&lt;/li&gt;
 &lt;/ul&gt;</description>
       <content>&lt;h2 id=&#34;contact&#34;&gt;Contact&lt;/h2&gt;
 &lt;p&gt;Trier University&lt;br&gt;
 Department of Mathematics&lt;br&gt;
 Universitätsring 15&lt;br&gt;
 54296 Trier&lt;br&gt;
-0651 / 201 - 3452&lt;br&gt;
 &lt;a href=&#34;mailto:stevens@uni-trier.de&#34;&gt;stevens@uni-trier.de&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Master of Science in Mathematics (2024)&lt;/strong&gt;&lt;br&gt;
+&lt;li&gt;&lt;strong&gt;Master of Science in Mathematics&lt;/strong&gt;&lt;br&gt;
+2024&lt;br&gt;
 Trier University, Germany&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Bachelor of Science in Business Mathematics (2022)&lt;/strong&gt;&lt;br&gt;
+&lt;li&gt;&lt;strong&gt;Bachelor of Science in Business Mathematics&lt;/strong&gt;&lt;br&gt;
+2022&lt;br&gt;
 Trier University, Germany&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;short-cv&#34;&gt;Short CV&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Since 07/2025:&lt;/strong&gt; Vice president of the &lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Since 10/2024:&lt;/strong&gt; PhD Student Mathematical Optimization at Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Since 10/2024:&lt;/strong&gt; Research and Teaching Assistant at Trier University, Department of Mathematics, working group &lt;a href=&#34;https://martinschmidt.squarespace.com/team&#34;&gt;&amp;ldquo;Nonlinear Optimization&amp;rdquo; (Prof. Dr. Martin Schmidt)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025:&lt;/strong&gt; Member of the Steering Committee within the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025:&lt;/strong&gt; Associate Member of the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;09/2024:&lt;/strong&gt; Master of Science in Mathematics, Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;09/2022:&lt;/strong&gt; Bachelor of Science in Business Mathematics, Trier University&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;08/2015 - 09/2018:&lt;/strong&gt; Banker at Kreissparkasse Rhein-Hunsrück&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;07/2025 - 07/2026&lt;/strong&gt; Vice president of the &lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Since 10/2024&lt;/strong&gt; PhD Student Mathematical Optimization at Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Since 10/2024&lt;/strong&gt; Research and Teaching Assistant at Trier University, Department of Mathematics, working group &lt;a href=&#34;https://martinschmidt.squarespace.com/team&#34;&gt;&amp;ldquo;Nonlinear Optimization&amp;rdquo; (Prof. Dr. Martin Schmidt)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025&lt;/strong&gt; Member of the Steering Committee within the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;10/2024 - 12/2025&lt;/strong&gt; Associate Member of the Research Training Group &lt;a href=&#34;https://alop.uni-trier.de/&#34;&gt;&amp;ldquo;Algorithmic Optimization&amp;rdquo; at Trier University&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;09/2024&lt;/strong&gt; Master of Science in Mathematics, Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;09/2022&lt;/strong&gt; Bachelor of Science in Business Mathematics, Trier University&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;08/2015 - 09/2018&lt;/strong&gt; Banker at Kreissparkasse Rhein-Hunsrück&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+    </item>
+    
+    <item>
+      <title>Imprint &amp; Privacy</title>
+      <link>http://localhost:1313/privacy/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/privacy/</guid>
+      <description>&lt;h2 id=&#34;imprint-impressum&#34;&gt;Imprint (Impressum)&lt;/h2&gt;
+&lt;p&gt;Simon Stevens&lt;br&gt;
+Trier University&lt;br&gt;
+Department of Mathematics&lt;br&gt;
+Universitätsring 15&lt;br&gt;
+54296 Trier&lt;br&gt;
+Germany&lt;/p&gt;
+&lt;p&gt;Email: &lt;a href=&#34;mailto:stevens@uni-trier.de&#34;&gt;stevens@uni-trier.de&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This is a personal website. It is not an official website of Trier University.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;responsible-person&#34;&gt;Responsible person&lt;/h2&gt;
+&lt;p&gt;The person responsible for data processing on this website (Art. 4(7) GDPR) is
+Simon Stevens, contact details as above.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;hosting&#34;&gt;Hosting&lt;/h2&gt;
+&lt;p&gt;This website is hosted by GitHub Pages (GitHub, Inc., USA). When you visit a
+page, GitHub logs and stores your IP address for security purposes. For details,
+see the &lt;a href=&#34;https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement&#34;&gt;GitHub General Privacy
+Statement&lt;/a&gt;.&lt;/p&gt;</description>
+      <content>&lt;h2 id=&#34;imprint-impressum&#34;&gt;Imprint (Impressum)&lt;/h2&gt;
+&lt;p&gt;Simon Stevens&lt;br&gt;
+Trier University&lt;br&gt;
+Department of Mathematics&lt;br&gt;
+Universitätsring 15&lt;br&gt;
+54296 Trier&lt;br&gt;
+Germany&lt;/p&gt;
+&lt;p&gt;Email: &lt;a href=&#34;mailto:stevens@uni-trier.de&#34;&gt;stevens@uni-trier.de&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This is a personal website. It is not an official website of Trier University.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;responsible-person&#34;&gt;Responsible person&lt;/h2&gt;
+&lt;p&gt;The person responsible for data processing on this website (Art. 4(7) GDPR) is
+Simon Stevens, contact details as above.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;hosting&#34;&gt;Hosting&lt;/h2&gt;
+&lt;p&gt;This website is hosted by GitHub Pages (GitHub, Inc., USA). When you visit a
+page, GitHub logs and stores your IP address for security purposes. For details,
+see the &lt;a href=&#34;https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement&#34;&gt;GitHub General Privacy
+Statement&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The legal basis is my legitimate interest in providing this website securely
+(Art. 6(1)(f) GDPR).&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;cookies-and-tracking&#34;&gt;Cookies and tracking&lt;/h2&gt;
+&lt;p&gt;This website does not set cookies, does not use analytics or tracking tools, and
+does not load content from third-party servers.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;your-rights&#34;&gt;Your rights&lt;/h2&gt;
+&lt;p&gt;You have the right to access, rectify, erase, and restrict the processing of
+your personal data, and to object to its processing (Art. 15–18 and 21 GDPR).
+You also have the right to lodge a complaint with a supervisory authority, for
+example the Landesbeauftragter für den Datenschutz und die Informationsfreiheit
+Rheinland-Pfalz.&lt;/p&gt;
+</content>
+    </item>
+    
+    <item>
+      <title>Presentations</title>
+      <link>http://localhost:1313/talks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/talks/</guid>
+      <description>&lt;h3 id=&#34;2026&#34;&gt;2026&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/slides/unique-games.pdf&#34;&gt;Slides&lt;/a&gt; &lt;strong&gt;Is Two The Best We Can Do?&lt;/strong&gt;    &lt;br&gt;
+Vertex Covers and the Unique Games Conjecture &lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;  &lt;br&gt;
+&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt; &lt;br&gt;
+November 3, 2026, Trier, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.pdf&#34;&gt;Poster&lt;/a&gt; &lt;strong&gt;Bilevel Optimization with a Piecewise-Linear Follower&lt;/strong&gt;  &lt;br&gt;
+&lt;em&gt;Poster&lt;/em&gt;  &lt;br&gt;
+&lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe Workshop 2026&lt;/a&gt; &lt;br&gt;
+October 19, 2026, Rome, Italy&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Bilevel Optimization with a Piecewise-Linear Follower&lt;/strong&gt; &lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung 2026&lt;/a&gt; &lt;br&gt;
+October 15, 2026, Lugano, Switzerland&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://ifors2026.at/home/&#34;&gt;IFORS 2026&lt;/a&gt; &lt;br&gt;
+July 17, 2026, Vienna, Austria&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/slides/world-cup-fun.pdf&#34;&gt;Slides&lt;/a&gt; &lt;strong&gt;Never Change a Winning Team - Unless It&amp;rsquo;s More Fun&lt;/strong&gt;&lt;br&gt;
+Optimizing Tournament Narratives via Multi-Commodity Flow Models&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
+June 2, 2026, Trier University, Germany&lt;/p&gt;</description>
+      <content>&lt;h3 id=&#34;2026&#34;&gt;2026&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/slides/unique-games.pdf&#34;&gt;Slides&lt;/a&gt; &lt;strong&gt;Is Two The Best We Can Do?&lt;/strong&gt;    &lt;br&gt;
+Vertex Covers and the Unique Games Conjecture &lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;  &lt;br&gt;
+&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt; &lt;br&gt;
+November 3, 2026, Trier, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.pdf&#34;&gt;Poster&lt;/a&gt; &lt;strong&gt;Bilevel Optimization with a Piecewise-Linear Follower&lt;/strong&gt;  &lt;br&gt;
+&lt;em&gt;Poster&lt;/em&gt;  &lt;br&gt;
+&lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe Workshop 2026&lt;/a&gt; &lt;br&gt;
+October 19, 2026, Rome, Italy&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Bilevel Optimization with a Piecewise-Linear Follower&lt;/strong&gt; &lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung 2026&lt;/a&gt; &lt;br&gt;
+October 15, 2026, Lugano, Switzerland&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://ifors2026.at/home/&#34;&gt;IFORS 2026&lt;/a&gt; &lt;br&gt;
+July 17, 2026, Vienna, Austria&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/slides/world-cup-fun.pdf&#34;&gt;Slides&lt;/a&gt; &lt;strong&gt;Never Change a Winning Team - Unless It&amp;rsquo;s More Fun&lt;/strong&gt;&lt;br&gt;
+Optimizing Tournament Narratives via Multi-Commodity Flow Models&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
+June 2, 2026, Trier University, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://conferences.cirm-math.fr/3620.html&#34;&gt;CIRM Workshop &amp;ldquo;Optimization at the second level&amp;rdquo;&lt;/a&gt;&lt;br&gt;
+March 18, 2026, Marseille, France&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2025&#34;&gt;2025&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/slides/introduction-to-intersection-cuts.pdf&#34;&gt;Slides&lt;/a&gt; &lt;strong&gt;A Gentle and Incomplete Introduction to Branch and Cut with Intersection Cuts&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
+November 18, 2025, Trier University, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://euroyoung.eu/naples2025/&#34;&gt;EUROYoung 2025&lt;/a&gt;&lt;br&gt;
+October 15, 2025, Naples, Italy&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://alop.uni-trier.de/event/international-workshop-on-algorithmic-optimization/&#34;&gt;International Workshop on Algorithmic Optimization&lt;/a&gt;&lt;br&gt;
+September 25, 2025, Trier, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://or2025.de/&#34;&gt;OR2025 Conference&lt;/a&gt;&lt;br&gt;
+September 3, 2025, Bielefeld, Germany&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Solving Decision-Dependent Robust Problems as Bilevel Optimization Problems&lt;/strong&gt;&lt;br&gt;
+&lt;em&gt;Talk&lt;/em&gt;&lt;br&gt;
+&lt;a href=&#34;https://euro2025leeds.uk/&#34;&gt;EURO2025 Conference&lt;/a&gt;&lt;br&gt;
+June 23, 2025, Leeds, UK&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
 </content>
     </item>
@@ -328,115 +552,198 @@ Accompanying open-source implementations: &lt;a href=&#34;https://github.com/sim
     </item>
     
     <item>
-      <title>Talks</title>
-      <link>http://localhost:1313/talks/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/talks/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Never Change a Winning Team - Unless It&amp;rsquo;s More Fun&lt;/strong&gt;&lt;br&gt;
-&lt;strong&gt;Optimizing Tournament Narratives via Multi-Commodity Flow Models&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
-June 2, 2026, Trier University, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://conferences.cirm-math.fr/3620.html&#34;&gt;CIRM Workshop &amp;ldquo;Optimization at the second level&amp;rdquo;&lt;/a&gt;&lt;br&gt;
-March 18, 2026, Marseille, France&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Gentle and Incomplete Introduction to Branch and Cut with Intersection Cuts&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
-November 18, 2025, Trier University, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://euroyoung.eu/naples2025/&#34;&gt;EUROYoung 2025&lt;/a&gt;&lt;br&gt;
-October 15, 2025, Naples, Italy&lt;/p&gt;</description>
-      <content>&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Never Change a Winning Team - Unless It&amp;rsquo;s More Fun&lt;/strong&gt;&lt;br&gt;
-&lt;strong&gt;Optimizing Tournament Narratives via Multi-Commodity Flow Models&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
-June 2, 2026, Trier University, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://conferences.cirm-math.fr/3620.html&#34;&gt;CIRM Workshop &amp;ldquo;Optimization at the second level&amp;rdquo;&lt;/a&gt;&lt;br&gt;
-March 18, 2026, Marseille, France&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Gentle and Incomplete Introduction to Branch and Cut with Intersection Cuts&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start&#34;&gt;SIAM Student Chapter&lt;/a&gt;&lt;br&gt;
-November 18, 2025, Trier University, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://euroyoung.eu/naples2025/&#34;&gt;EUROYoung 2025&lt;/a&gt;&lt;br&gt;
-October 15, 2025, Naples, Italy&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://alop.uni-trier.de/event/international-workshop-on-algorithmic-optimization/&#34;&gt;International Workshop on Algorithmic Optimization&lt;/a&gt;&lt;br&gt;
-September 25, 2025, Trier, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://or2025.de/&#34;&gt;OR2025 Conference&lt;/a&gt;&lt;br&gt;
-September 3, 2025, Bielefeld, Germany&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Solving Decision-Dependent Robust Problems as Bilevel Optimization Problems&lt;/strong&gt;&lt;br&gt;
-&lt;a href=&#34;https://euro2025leeds.uk/&#34;&gt;EURO2025 Conference&lt;/a&gt;&lt;br&gt;
-June 23, 2025, Leeds, UK&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-    </item>
-    
-    <item>
       <title>Teaching</title>
       <link>http://localhost:1313/teaching/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>http://localhost:1313/teaching/</guid>
-      <description>&lt;h3 id=&#34;summer-term-2026&#34;&gt;Summer Term 2026&lt;/h3&gt;
+      <description>&lt;h3&gt;Winter Term 2026/27&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Nonlinear Optimization&lt;/li&gt;
-&lt;li&gt;Bilevel Optimization II&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-0-0&#34;&gt;Linear Algebra&lt;/button&gt;
+    &lt;div id=&#34;course-0-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Linear Algebra&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Winter Term 2026/27&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;German&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-0-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;winter-term-202526&#34;&gt;Winter Term 2025/26&lt;/h3&gt;
+&lt;h3&gt;Summer Term 2026&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Bilevel Optimization I&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-1-0&#34;&gt;Nonlinear Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-1-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Nonlinear Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2026&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-1-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-1-1&#34;&gt;Bilevel Optimization II&lt;/button&gt;
+    &lt;div id=&#34;course-1-1&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Bilevel Optimization II&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2026&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-1-1&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;summer-term-2025&#34;&gt;Summer Term 2025&lt;/h3&gt;
+&lt;h3&gt;Winter Term 2025/26&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Numerical Optimization&lt;/li&gt;
-&lt;li&gt;Nonlinear Optimization&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-2-0&#34;&gt;Bilevel Optimization I&lt;/button&gt;
+    &lt;div id=&#34;course-2-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Bilevel Optimization I&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Winter Term 2025/26&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-2-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;winter-term-202425&#34;&gt;Winter Term 2024/25&lt;/h3&gt;
+&lt;h3&gt;Summer Term 2025&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Linear Optimization&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <content>&lt;h3 id=&#34;summer-term-2026&#34;&gt;Summer Term 2026&lt;/h3&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-3-0&#34;&gt;Numerical Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-3-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Numerical Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2025&lt;/p&gt;</description>
+      <content>
+&lt;h3&gt;Winter Term 2026/27&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Nonlinear Optimization&lt;/li&gt;
-&lt;li&gt;Bilevel Optimization II&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-0-0&#34;&gt;Linear Algebra&lt;/button&gt;
+    &lt;div id=&#34;course-0-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Linear Algebra&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Winter Term 2026/27&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;German&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-0-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;winter-term-202526&#34;&gt;Winter Term 2025/26&lt;/h3&gt;
+&lt;h3&gt;Summer Term 2026&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Bilevel Optimization I&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-1-0&#34;&gt;Nonlinear Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-1-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Nonlinear Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2026&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-1-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-1-1&#34;&gt;Bilevel Optimization II&lt;/button&gt;
+    &lt;div id=&#34;course-1-1&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Bilevel Optimization II&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2026&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-1-1&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;summer-term-2025&#34;&gt;Summer Term 2025&lt;/h3&gt;
+&lt;h3&gt;Winter Term 2025/26&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Numerical Optimization&lt;/li&gt;
-&lt;li&gt;Nonlinear Optimization&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-2-0&#34;&gt;Bilevel Optimization I&lt;/button&gt;
+    &lt;div id=&#34;course-2-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Bilevel Optimization I&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Winter Term 2025/26&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-2-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;winter-term-202425&#34;&gt;Winter Term 2024/25&lt;/h3&gt;
+&lt;h3&gt;Summer Term 2025&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Linear Optimization&lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-3-0&#34;&gt;Numerical Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-3-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Numerical Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2025&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-3-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-3-1&#34;&gt;Nonlinear Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-3-1&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Nonlinear Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Summer Term 2025&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;English&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-3-1&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
 &lt;/ul&gt;
+&lt;h3&gt;Winter Term 2024/25&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;
+    &lt;button type=&#34;button&#34; class=&#34;course-card&#34; popovertarget=&#34;course-4-0&#34;&gt;Linear Optimization&lt;/button&gt;
+    &lt;div id=&#34;course-4-0&#34; class=&#34;course-popover&#34; popover&gt;
+      &lt;h4&gt;Linear Optimization&lt;/h4&gt;
+      &lt;p class=&#34;course-popover__term&#34;&gt;Winter Term 2024/25&lt;/p&gt;
+      &lt;dl&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;Exercise Sessions&lt;/dd&gt;
+        &lt;dt&gt;Language&lt;/dt&gt;
+        &lt;dd&gt;German&lt;/dd&gt;
+      &lt;/dl&gt;
+      &lt;button type=&#34;button&#34; class=&#34;button course-popover__close&#34; popovertarget=&#34;course-4-0&#34; popovertargetaction=&#34;hide&#34;&gt;Close&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
 </content>
     </item>
     

@@ -4,10 +4,16 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-07-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/news/</loc>
-    <lastmod>2026-07-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/news/poster_rome/</loc>
+    <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/news/talk_lugano/</loc>
+    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/news/talk_wien/</loc>
     <lastmod>2026-07-17T00:00:00+00:00</lastmod>
@@ -51,11 +57,13 @@
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>
+    <loc>http://localhost:1313/privacy/</loc>
+  </url><url>
+    <loc>http://localhost:1313/talks/</loc>
+  </url><url>
     <loc>http://localhost:1313/publications/</loc>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-  </url><url>
-    <loc>http://localhost:1313/talks/</loc>
   </url><url>
     <loc>http://localhost:1313/teaching/</loc>
   </url>

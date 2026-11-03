@@ -6,7 +6,53 @@
     <description>Recent content in News on </description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 17 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/news/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 19 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/news/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Poster Presentation at the MIP Europe Workshop 2026 in Rome</title>
+      <link>http://localhost:1313/news/poster_rome/</link>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/news/poster_rome/</guid>
+      <description>&lt;p&gt;I had the pleasure of participating in the poster session at the &lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe
+Workshop 2026&lt;/a&gt; in Rome and presenting
+our recent work on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt;
+(jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A. Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;). You
+can already find all our numerical results
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;.
+Stay tuned for the paper!&lt;/p&gt;</description>
+      <content>&lt;p&gt;I had the pleasure of participating in the poster session at the &lt;a href=&#34;https://www.mixedinteger.org/EUROMIP/2026/&#34;&gt;MIP Europe
+Workshop 2026&lt;/a&gt; in Rome and presenting
+our recent work on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt;
+(jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A. Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;). You
+can already find all our numerical results
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;.
+Stay tuned for the paper!&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.pdf&#34;&gt;&lt;img src=&#34;http://localhost:1313/img/news/poster_mip-europe-2026.png&#34; alt=&#34;Poster presented at the MIP Europe Workshop 2026&#34;&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    </item>
+    
+    <item>
+      <title>Talk at the EUROYoung Workshop 2026 in Lugano</title>
+      <link>http://localhost:1313/news/talk_lugano/</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/news/talk_lugano/</guid>
+      <description>&lt;p&gt;Today, I presented our new work (jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A.
+Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;) on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a
+Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt; for the first time at the &lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung Workshop
+2026&lt;/a&gt; in Lugano. You can already check out all
+the numerical results contained in our computational study
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;. The
+preprint will follow shortly. Stay tuned!&lt;/p&gt;</description>
+      <content>&lt;p&gt;Today, I presented our new work (jointly with &lt;em&gt;Henri Lefebvre&lt;/em&gt;, &lt;em&gt;Oleg A.
+Prokopyev&lt;/em&gt; and &lt;em&gt;Martin Schmidt&lt;/em&gt;) on &lt;strong&gt;&amp;ldquo;Bilevel Optimization with a
+Piecewise-Linear Follower&amp;rdquo;&lt;/strong&gt; for the first time at the &lt;a href=&#34;https://euroyoung.eu/lugano2026/&#34;&gt;EUROYoung Workshop
+2026&lt;/a&gt; in Lugano. You can already check out all
+the numerical results contained in our computational study
+&lt;a href=&#34;https://simstevens.github.io/pwl-bilevel-numerical-study/index.html&#34;&gt;here&lt;/a&gt;. The
+preprint will follow shortly. Stay tuned!&lt;/p&gt;
+</content>
+    </item>
+    
     <item>
       <title>Talk at IFORS 2026 in Vienna</title>
       <link>http://localhost:1313/news/talk_wien/</link>
@@ -15,7 +61,7 @@
       <guid>http://localhost:1313/news/talk_wien/</guid>
       <description>&lt;p&gt;Today, I had the great pleasure of presenting our work on &lt;strong&gt;&amp;quot;&lt;a href=&#34;https://optimization-online.org/?p=33886&#34;&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/a&gt;&amp;quot;&lt;/strong&gt; at the &lt;a href=&#34;https://ifors2026.at/home/&#34;&gt;IFORS 2026&lt;/a&gt; conference in Vienna. I really enjoyed the discussions and the exchange of ideas (both research-related and not) that took place during the week.&lt;/p&gt;</description>
       <content>&lt;p&gt;Today, I had the great pleasure of presenting our work on &lt;strong&gt;&amp;quot;&lt;a href=&#34;https://optimization-online.org/?p=33886&#34;&gt;A Branch-and-Cut Approach for Decision-Dependent Robust Optimization Problems&lt;/a&gt;&amp;quot;&lt;/strong&gt; at the &lt;a href=&#34;https://ifors2026.at/home/&#34;&gt;IFORS 2026&lt;/a&gt; conference in Vienna. I really enjoyed the discussions and the exchange of ideas (both research-related and not) that took place during the week.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/news/ifors_vienna.jpg&#34; alt=&#34;At IFORS 2026 in Vienna&#34;&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/news/ifors_vienna.jpeg&#34; alt=&#34;At IFORS 2026 in Vienna&#34;&gt;&lt;/p&gt;</content>
     </item>
     
     <item>

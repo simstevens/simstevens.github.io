@@ -487,6 +487,18 @@
     transform: scale(1.06);
   }
 
+  /* A PDF link in a talk card (slides or poster, written first) floats to its top-right corner. */
+  .page-content--talks li a[href$=".pdf"] {
+    float: right;
+    margin: 0 0 0.4rem 0.8rem;
+    color: var(--link-color) !important;
+  }
+
+  .page-content--talks li a[href$=".pdf"]:hover,
+  .page-content--talks li a[href$=".pdf"]:focus-visible {
+    color: var(--accent) !important;
+  }
+
   /* Emphasised text in a talk card (e.g. *Poster Presentation*) is shown as a tag. */
   .page-content--talks li em {
     display: inline-block;

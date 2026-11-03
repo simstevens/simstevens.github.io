@@ -4,7 +4,14 @@ title: "Presentations"
 
 ### 2026
 
-* **Bilevel Optimization with a Piecewise-Linear Follower**     
+* [Slides](/slides/unique-games.pdf) **Is Two The Best We Can Do?**       
+    Vertex Covers and the Unique Games Conjecture    
+    *Talk*     
+    [SIAM Student Chapter](https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start)    
+    November 3, 2026, Trier, Germany
+    
+
+* [Poster](/img/news/poster_mip-europe-2026.pdf) **Bilevel Optimization with a Piecewise-Linear Follower**     
     *Poster*     
     [MIP Europe Workshop 2026](https://www.mixedinteger.org/EUROMIP/2026/)    
     October 19, 2026, Rome, Italy
@@ -19,8 +26,8 @@ title: "Presentations"
     [IFORS 2026](https://ifors2026.at/home/)    
     July 17, 2026, Vienna, Austria
 
-* **Never Change a Winning Team - Unless It's More Fun**   
-    **Optimizing Tournament Narratives via Multi-Commodity Flow Models**   
+* [Slides](/slides/world-cup-fun.pdf) **Never Change a Winning Team - Unless It's More Fun**   
+    Optimizing Tournament Narratives via Multi-Commodity Flow Models   
     *Talk*   
     [SIAM Student Chapter](https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start)  
     June 2, 2026, Trier University, Germany
@@ -32,7 +39,7 @@ title: "Presentations"
 
 ### 2025
 
-* **A Gentle and Incomplete Introduction to Branch and Cut with Intersection Cuts**   
+* [Slides](/slides/introduction-to-intersection-cuts.pdf) **A Gentle and Incomplete Introduction to Branch and Cut with Intersection Cuts**   
     *Talk*   
     [SIAM Student Chapter](https://www.uni-trier.de/studium/leben/freizeit/hochschulgruppen/siam-student-chapter/start)   
     November 18, 2025, Trier University, Germany

@@ -95,6 +95,22 @@
     margin: 0;
   }
 
+  /* Header stays anchored at the top while scrolling; the padding/margin pair keeps the unscrolled layout unchanged. */
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--background);
+    padding-block: 12px;
+    margin-top: -12px;
+    margin-bottom: 8px;
+  }
+
+  /* Keep heading anchors from landing underneath the sticky header. */
+  html {
+    scroll-padding-top: 6rem;
+  }
+
   /* Framed boxes: corner radius = inner photo radius (16px) + frame padding (20px). */
   .framed {
     border-radius: 36px;
